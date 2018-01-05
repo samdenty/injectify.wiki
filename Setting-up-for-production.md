@@ -33,12 +33,12 @@ For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. 
 1. Clone this repo
 2. Copy `server.config.example.js` to `server.config.js`
 3. Replace the GitHub `client_id` and `client_secret` values with your newly created applications ones.
-<img src="https://i.imgur.com/JId0Wyk.png" alt="GitHub client ID & secret" height="200">
-<img src="https://i.imgur.com/cRcES59.png" alt="server.config.js" height="200">
+<img src="https://i.imgur.com/JId0Wyk.png" alt="GitHub client ID & secret" height="150">
+<img src="https://i.imgur.com/cRcES59.png" alt="server.config.js" height="150">
 
 4. Replace the MongoDB `url`, `username` and `password` values with your newly created mLab database's ones.
-<img src="https://i.imgur.com/yrbxLlY.png" alt="mLab database url" height="150">
-<img src="https://i.imgur.com/JH0mFVg.png" alt="server.config.js" height="150">
+<img src="https://i.imgur.com/yrbxLlY.png" alt="mLab database url" height="110">
+<img src="https://i.imgur.com/JH0mFVg.png" alt="server.config.js" height="110">
 
 5. Run the following in a terminal at the root of the injectify repo:
 
