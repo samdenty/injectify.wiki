@@ -1,4 +1,3 @@
-## Getting started
 1. Clone this repo
 2. [Download & install MongoDB](https://www.mongodb.com/download-center#community)
 >
