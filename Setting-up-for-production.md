@@ -5,12 +5,17 @@
 
 # Installing
 ## Creating a MongoDB server
-For simplicity, we're going to use [mLab](https://mlab.com). Though you could [[setup your own MongoDB server|Setting up for development]].
+For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. Though it's recommended to [[setup your own MongoDB server|Setting up for development]] if you plan to have a lot of traffic.
 
 1. Head over to [mLab and create an account](https://mlab.com/signup/) (make sure to verify your email)
 2. Click on <kbd>Create new</kbd> in the upper right corner
 3. Select <kbd>Sandbox</kbd> and then click <kbd>Continue</kbd><br><br>
 ![New deployment](https://i.imgur.com/R5F6sd1.png)
+4. Select your preferred region and click <kbd>Continue</kbd><br><br>
+5. Enter `injectify` as the database name, click <kbd>Continue</kbd><br><br> and then <kbd>Submit order</kbd>
+6. Click on your new database and select <kbd>Users</kbd> and then <kbd>Add database user</kbd>
+![Add database user](https://i.imgur.com/iOB8B4A.png)
+7. Choose a username and password and click <kbd>Create</kbd> (make sure `read-only` is left unchecked)
 
 ## Creating a GitHub oauth application
 1. Create a [new GitHub application](https://github.com/settings/applications/new) with the following values:
@@ -26,9 +31,14 @@ For simplicity, we're going to use [mLab](https://mlab.com). Though you could [[
 
 ## Setting up the server
 1. Clone this repo
-2. Copy `server.config.example.js` to `server.config.js` and replace the GitHub `client_id` and `client_secret` values.
+2. Copy `server.config.example.js` to `server.config.js`
+3. Replace the GitHub `client_id` and `client_secret` values with your newly created applications ones.
 <img src="https://i.imgur.com/JId0Wyk.png" alt="GitHub client ID & secret" height="200">
 <img src="https://i.imgur.com/cRcES59.png" alt="server.config.js" height="200">
+
+4. Replace the MongoDB `url`, `username` and `password` values with your newly created mLab database's ones.
+<img src="https://i.imgur.com/yrbxLlY.png" alt="mLab database url" height="150">
+<img src="https://i.imgur.com/JH0mFVg.png" alt="server.config.js" height="150">
 
 5. Run the following in a terminal at the root of the injectify repo:
 
