@@ -5,7 +5,7 @@
 
 # Installing
 ## Creating a MongoDB server
-For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. Though it's recommended to [[setup your own MongoDB server|Setting up for development]] if you plan to have a lot of traffic.
+For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. Though it's recommended to [[setup your own MongoDB server|Setting-up:-development]] if you plan to have a lot of traffic.
 
 1. Head over to [mLab and create an account](https://mlab.com/signup/) (make sure to verify your email)
 2. Click on <kbd>Create new</kbd> in the upper right corner
