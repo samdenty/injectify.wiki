@@ -1,0 +1,3 @@
+- Getting started
+  - Setting up a server
+  - Setting up a dev-server
