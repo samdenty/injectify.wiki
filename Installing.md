@@ -35,7 +35,7 @@ For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. 
 <img src="https://i.imgur.com/JId0Wyk.png" alt="GitHub client ID & secret" height="150">
 <img src="https://i.imgur.com/cRcES59.png" alt="server.config.js" height="150">
 
-4. Replace `mongodb` value with your newly created mLab databases URL in the format `mongodb://<dbuser>:<dbpassword>@XXXX.mlab.com:XXXX/injectify`.
+4. Replace the `mongodb` value with your newly created mLab URL, in the format `mongodb://<dbuser>:<dbpassword>@XXXX.mlab.com:XXXX/injectify`.
 <img src="https://i.imgur.com/UBtGrCh.png" alt="mLab database url" height="110">
 <img src="https://i.imgur.com/TE8DaLj.png" alt="server.config.js" height="110">
 
@@ -43,7 +43,7 @@ For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. 
 
 ```bash
 sudo npm i -g yarn
-yarn add global pm2
+yarn global add pm2
 yarn run install-all
 yarn run deploy
 ```
