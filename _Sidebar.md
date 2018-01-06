@@ -1,3 +1,7 @@
 - Getting started
-  - Setting up a server
-  - Setting up a dev-server
+  - [[Installing]]
+- Development
+  - [[Setting up the dev-server|Development-server]]
+- Builds and deployment
+  - [[CircleCI|Builds-and-deployment:-CircleCI]]
+  - [[TravisCI|Builds-and-deployment:-TravisCI]]
