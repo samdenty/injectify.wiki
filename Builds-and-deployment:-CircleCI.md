@@ -8,7 +8,7 @@ Injectify supports continuous integration via the use of CircleCi. This basicall
 ## Requirements
 - VPS running the Injectify server
 
-## CircleCI
+## Setting up
 1. [Fork this repository](https://github.com/samdenty99/injectify/fork) to your own GitHub account.
 2. Head over to [https://circleci.com/](https://travis-ci.org/) and login with your GitHub account.
 3. Go over to your [projects section](https://circleci.com/projects/gh/samdenty99)
