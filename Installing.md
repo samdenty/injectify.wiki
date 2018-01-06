@@ -1,9 +1,8 @@
-# Requirements
+## Requirements
 - MongoDB server
 - NodeJS
 - Yarn package manager
 
-# Installing
 ## Creating a MongoDB server
 For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. Though it's recommended to [[setup your own MongoDB server|Development server]] if you plan to have a lot of traffic.
 
