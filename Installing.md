@@ -43,6 +43,7 @@ For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. 
 
 ```bash
 sudo npm i -g yarn
+yarn global add typescript
 yarn global add pm2
 yarn run install-all
 yarn run deploy
