@@ -12,6 +12,9 @@
 # install Yarn package manager
 sudo npm i -g yarn
 
+# install the typescript compiler
+yarn global add typescript
+
 # make sure you're in the root of the Injectify repo
 yarn run install-all
 
