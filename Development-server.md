@@ -16,7 +16,7 @@ sudo npm i -g yarn
 yarn global add typescript
 
 # make sure you're in the root of the Injectify repo
-yarn run install-all
+yarn run install:all
 
 # this will start the MongoDB database & the webpack dev server
 yarn run dev
