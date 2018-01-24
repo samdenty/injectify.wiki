@@ -2,7 +2,7 @@
 - MongoDB server
 - NodeJS
 - Yarn package manager
-- (Optional) [A swap file](https://unix.stackexchange.com/questions/295833/increase-swap-space-in-linux-through-terminal) - reason being that [Webpack uses loads of memory](https://github.com/webpack/webpack/issues/1914)
+- (Optional) [A swap file](https://unix.stackexchange.com/a/295852/216455) - reason being that [Webpack uses loads of memory](https://github.com/webpack/webpack/issues/1914)
 
 ## Creating a MongoDB server
 For simplicity, we're going to use [mLab](https://mlab.com) with the Free plan. Though it's recommended to [[setup your own MongoDB server|Development server]] if you plan to have a lot of traffic.
